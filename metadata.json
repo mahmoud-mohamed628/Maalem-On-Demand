@@ -1,0 +1,6 @@
+{
+  "name": "Maalem On-Demand",
+  "description": "Plateforme de services à domicile à la demande au Maroc avec système d'enchères en direct et chat",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
